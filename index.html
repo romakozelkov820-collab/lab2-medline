@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Медлиния — учебный сайт семейной медицинской клиники.">
+  <title>Главная — Медлиния</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="app.js" defer></script>
+  <noscript><style>
+    .header__inner { flex-wrap: wrap; padding-block: .6rem; }
+    .header .nav { position: static; display: block; box-shadow: none; }
+    .header .nav__list { flex-direction: row; padding: 0; }
+    .header .burger, .header .header__account { display: none; }
+  </style></noscript>
+</head>
+<body class="home">
+<a class="skip-link" href="#main">К основному содержанию</a>
+<header class="header" data-header>
+  <div class="layout header__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Медлиния</a>
+    <button type="button" class="button button_icon burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav" data-menu>
+      <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Главное меню">
+      <ul class="nav__list"><li><a class="nav__link" href="index.html" aria-current="page">Главная</a></li>
+<li><a class="nav__link" href="services.html">Услуги</a></li>
+<li><a class="nav__link" href="doctors.html">Врачи</a></li>
+<li><a class="nav__link" href="contacts.html">Запись</a></li></ul>
+    </nav>
+    <button class="button button_outline header__account" type="button" data-account-open>
+      <span class="account-icon" aria-hidden="true"></span>Войти
+    </button>
+  </div>
+</header>
+<main id="main">
+  <section class="home-hero layout" aria-labelledby="home-title">
+    <h1 id="home-title">Семейная клиника в Москве</h1>
+    <img class="home-hero__image" src="assets/positivus-hero.svg" alt="" width="601" height="515" fetchpriority="high">
+    <div class="home-hero__action">
+      <p>Консультации врачей, диагностика и анализы в одной клинике. Выберите специалиста или услугу и оставьте заявку на приём.</p>
+      <a class="button button_primary" href="contacts.html#feedback">Записаться на приём</a>
+    </div>
+  </section>
+  <ul class="layout home-logos" aria-label="Логотипы из макета Positivus" role="list">
+    <li><img src="assets/positivus-logo-amazon.svg" alt="Amazon" width="125" height="48"></li>
+    <li><img src="assets/positivus-logo-dribbble.svg" alt="Dribbble" width="127" height="48"></li>
+    <li><img src="assets/positivus-logo-hubspot.svg" alt="HubSpot" width="129" height="48"></li>
+    <li><img src="assets/positivus-logo-notion.svg" alt="Notion" width="147" height="48"></li>
+    <li><img src="assets/positivus-logo-netflix.svg" alt="Netflix" width="126" height="48"></li>
+    <li><img src="assets/positivus-logo-zoom.svg" alt="Zoom" width="111" height="48"></li>
+  </ul>
+
+  <section class="home-section layout" aria-labelledby="home-services">
+    <header class="home-heading">
+      <h2 id="home-services">Услуги</h2>
+      <p>В клинике принимают терапевт, кардиолог и невролог. Здесь же можно пройти обследования и сдать анализы.</p>
+    </header>
+    <ul class="home-grid home-grid_services">
+      <li>
+        <article class="home-service home-service_gray">
+          <h3><span>Приём терапевта</span></h3>
+          <img src="assets/positivus-service-1.png" alt="" width="256" height="256" loading="lazy">
+          <a class="home-more" href="services.html#consult-therapist" aria-label="Подробнее: Приём терапевта"><span class="home-more__icon" aria-hidden="true">↗</span><span>Подробнее</span></a>
+        </article>
+      </li>
+      <li>
+        <article class="home-service home-service_green">
+          <h3><span>Приём кардиолога</span></h3>
+          <img src="assets/positivus-service-2.png" alt="" width="256" height="256" loading="lazy">
+          <a class="home-more" href="services.html#consult-cardiologist" aria-label="Подробнее: Приём кардиолога"><span class="home-more__icon" aria-hidden="true">↗</span><span>Подробнее</span></a>
+        </article>
+      </li>
+      <li>
+        <article class="home-service home-service_dark">
+          <h3><span>ЭКГ с расшифровкой</span></h3>
+          <img src="assets/positivus-service-3.png" alt="" width="256" height="256" loading="lazy">
+          <a class="home-more" href="services.html#ecg" aria-label="Подробнее: ЭКГ с расшифровкой"><span class="home-more__icon" aria-hidden="true">↗</span><span>Подробнее</span></a>
+        </article>
+      </li>
+      <li>
+        <article class="home-service home-service_gray">
+          <h3><span>УЗИ брюшной полости</span></h3>
+          <img src="assets/positivus-service-4.png" alt="" width="256" height="256" loading="lazy">
+          <a class="home-more" href="services.html#us-abdomen" aria-label="Подробнее: УЗИ брюшной полости"><span class="home-more__icon" aria-hidden="true">↗</span><span>Подробнее</span></a>
+        </article>
+      </li>
+      <li>
+        <article class="home-service home-service_green">
+          <h3><span>Общий анализ крови</span></h3>
+          <img src="assets/positivus-service-5.png" alt="" width="256" height="256" loading="lazy">
+          <a class="home-more" href="services.html#cbc" aria-label="Подробнее: Общий анализ крови"><span class="home-more__icon" aria-hidden="true">↗</span><span>Подробнее</span></a>
+        </article>
+      </li>
+      <li>
+        <article class="home-service home-service_dark">
+          <h3><span>Анализ на ферритин</span></h3>
+          <img src="assets/positivus-service-6.png" alt="" width="256" height="256" loading="lazy">
+          <a class="home-more" href="services.html#ferritin" aria-label="Подробнее: Анализ на ферритин"><span class="home-more__icon" aria-hidden="true">↗</span><span>Подробнее</span></a>
+        </article>
+      </li>
+    </ul>
+    <div class="home-section__action"><a class="button button_primary" href="services.html">Все услуги и цены</a></div>
+  </section>
+
+  <section class="home-section layout" aria-labelledby="home-cta">
+    <div class="home-cta">
+      <div>
+        <h2 id="home-cta">Нужна помощь с выбором врача?</h2>
+        <p>Если сомневаетесь, к кому записаться, начните с терапевта.</p>
+        <a class="button button_primary" href="contacts.html?service=consult-therapist#feedback">Записаться к терапевту</a>
+      </div>
+      <img src="assets/positivus-cta.svg" alt="" width="359" height="395" loading="lazy">
+    </div>
+  </section>
+
+  <section class="home-section layout" aria-labelledby="home-visit">
+    <header class="home-heading">
+      <h2 id="home-visit">Перед визитом</h2>
+      <p>Найдите специалиста, посмотрите стоимость приёма и уточните, как добраться.</p>
+    </header>
+    <ul class="home-visit">
+      <li><p>Специализация врачей и темы консультаций.</p><a href="doctors.html">Выбрать врача <span aria-hidden="true">↗</span></a></li>
+      <li><p>Стоимость консультаций, обследований и анализов.</p><a href="services.html#price">Посмотреть цены <span aria-hidden="true">↗</span></a></li>
+      <li><p>Адрес клиники, часы работы и карта.</p><a href="contacts.html">Как добраться <span aria-hidden="true">↗</span></a></li>
+    </ul>
+  </section>
+
+  <section class="home-section layout" aria-labelledby="home-steps">
+    <header class="home-heading">
+      <h2 id="home-steps">Как записаться</h2>
+      <p>Три шага от выбора услуги до подтверждения визита.</p>
+    </header>
+    <ol class="home-steps">
+      <li><details open><summary><span>Выберите врача или услугу</span></summary><p>Посмотрите список специалистов и прайс-лист. В карточках врачей и услуг есть ссылки на запись.</p></details></li>
+      <li><details><summary><span>Заполните форму</span></summary><p>Укажите тему обращения и удобное время визита. Для проверки учебной формы используйте вымышленные данные.</p></details></li>
+      <li><details><summary><span>Дождитесь подтверждения</span></summary><p>В рабочей версии дату и время приёма подтвердит администратор.</p></details></li>
+    </ol>
+  </section>
+
+  <section class="home-section layout" aria-labelledby="home-doctors">
+    <header class="home-heading">
+      <h2 id="home-doctors">Врачи</h2>
+      <p>Выберите специалиста по направлению приёма. Имена и портреты в учебном проекте приведены для примера.</p>
+    </header>
+    <ul class="home-grid home-grid_team">
+      <li>
+        <article class="home-specialist">
+          <div class="home-specialist__identity">
+            <img src="assets/positivus-team-1.png" alt="" width="110" height="106" loading="lazy">
+            <div><h3>Елена Морозова</h3><p>Терапевт</p></div>
+          </div>
+          <p>Проводит первичный приём, разбирает результаты исследований и составляет план дальнейших обследований.</p>
+        </article>
+      </li>
+      <li>
+        <article class="home-specialist">
+          <div class="home-specialist__identity">
+            <img src="assets/positivus-team-3.png" alt="" width="103" height="103" loading="lazy">
+            <div><h3>Алексей Волков</h3><p>Кардиолог</p></div>
+          </div>
+          <p>Консультирует по вопросам здоровья сердца и сосудов и оценивает результаты ЭКГ.</p>
+        </article>
+      </li>
+      <li>
+        <article class="home-specialist">
+          <div class="home-specialist__identity">
+            <img src="assets/positivus-team-4.png" alt="" width="103" height="103" loading="lazy">
+            <div><h3>Мария Лебедева</h3><p>Невролог</p></div>
+          </div>
+          <p>Консультирует по поводу головной боли и других жалоб, связанных с нервной системой.</p>
+        </article>
+      </li>
+    </ul>
+    <div class="home-section__action"><a class="button button_primary" href="doctors.html">Все врачи</a></div>
+  </section>
+
+  <section class="home-section layout" aria-labelledby="home-faq">
+    <header class="home-heading">
+      <h2 id="home-faq">Частые вопросы</h2>
+      <p>Адрес клиники, график работы и информация для тех, кто планирует визит.</p>
+    </header>
+    <div class="home-faq">
+      <details><summary>Где находится клиника?</summary><p>Москва, улица Покровка, 17. <a href="contacts.html">Открыть карту</a>.</p></details>
+      <details><summary>Когда можно прийти?</summary><p>Клиника открыта ежедневно с 09:00 до 20:00.</p></details>
+      <details><summary>Где посмотреть цены?</summary><p>Стоимость всех девяти услуг приведена в <a href="services.html#price">прайс-листе</a>.</p></details>
+    </div>
+  </section>
+
+  <section class="home-section layout" id="feedback" aria-labelledby="home-contact">
+    <header class="home-heading">
+      <h2 id="home-contact">Обратная связь</h2>
+      <p>В учебной версии заявки не отправляются. Используйте вымышленные данные.</p>
+    </header>
+    <div class="home-contact">
+      <form class="form" action="contacts.html#feedback" method="post" data-form="feedback">
+        <div class="form__field"><label for="feedback-name">Ваше имя <span aria-hidden="true">*</span></label><input id="feedback-name" name="name" type="text" required autocomplete="name" maxlength="80"></div>
+        <div class="form__field"><label for="feedback-email">Электронная почта <span aria-hidden="true">*</span></label><input id="feedback-email" name="email" type="email" required autocomplete="email"></div>
+        <div class="form__field">
+          <label for="feedback-subject">Тема обращения <span aria-hidden="true">*</span></label>
+          <select id="feedback-subject" name="subject" required>
+            <option value="">Выберите тему</option><option value="general">Общий вопрос</option><option value="feedback">Отзыв о клинике</option><optgroup label="Консультации"><option value="consult-therapist">Приём терапевта</option><option value="consult-cardiologist">Приём кардиолога</option><option value="consult-neurologist">Приём невролога</option></optgroup><optgroup label="Диагностика"><option value="ecg">ЭКГ с расшифровкой</option><option value="us-abdomen">УЗИ брюшной полости</option><option value="us-thyroid">УЗИ щитовидной железы</option></optgroup><optgroup label="Анализы"><option value="cbc">Общий анализ крови</option><option value="ferritin">Ферритин</option><option value="glucose">Глюкоза крови</option></optgroup>
+          </select>
+        </div>
+        <div class="form__field">
+          <label for="feedback-message">Сообщение <span aria-hidden="true">*</span></label>
+          <textarea id="feedback-message" name="message" required rows="5" maxlength="1000" placeholder="Например, укажите удобный день для визита"></textarea>
+        </div>
+        <label class="form__check" for="feedback-privacy"><input id="feedback-privacy" name="privacy" type="checkbox" required> Даю согласие на обработку данных <span aria-hidden="true">*</span></label>
+        <details class="form__terms"><summary>Как используются данные</summary><p>В учебной версии поля используются для демонстрации проверки формы. Введённые данные не отправляются и не сохраняются.</p></details>
+        <button class="button button_primary" type="submit">Отправить заявку <span class="arrow" aria-hidden="true"></span></button>
+        <p class="form__status" role="status"></p>
+      </form>
+      <img src="assets/positivus-contact.svg" alt="" width="692" height="649" loading="lazy">
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="layout home-footer">
+    <div class="footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Медлиния</a><p>Семейная клиника в Москве</p></div>
+      <nav aria-label="Меню в подвале"><ul class="nav__list"><li><a class="nav__link" href="index.html" aria-current="page">Главная</a></li>
+<li><a class="nav__link" href="services.html">Услуги</a></li>
+<li><a class="nav__link" href="doctors.html">Врачи</a></li>
+<li><a class="nav__link" href="contacts.html">Запись</a></li></ul></nav>
+      <div><a class="footer__link" href="contacts.html#feedback">Обратная связь <span class="arrow" aria-hidden="true"></span></a><p>Ежедневно, 09:00–20:00</p></div>
+    </div>
+    <p class="footer__note">Учебный проект. Контакты, специалисты и цены приведены для примера.</p>
+  </div>
+</footer>
+<dialog class="account" id="account" aria-labelledby="account-login-title">
+  <button type="button" class="button button_icon account__close" aria-label="Закрыть окно" data-account-close>×</button>
+  <div data-account-view="login">
+    <h2 id="account-login-title" tabindex="-1">Вход в аккаунт</h2>
+    <form class="form" action="#account" method="post" data-form="login">
+      <div class="form__field"><label for="login-email">Электронная почта <span aria-hidden="true">*</span></label><input id="login-email" name="email" type="email" required autocomplete="username"></div>
+      <div class="form__field"><label for="login-password">Пароль <span aria-hidden="true">*</span></label><input id="login-password" name="password" type="password" required autocomplete="current-password"></div>
+      <label class="form__check" for="login-remember"><input id="login-remember" name="remember" type="checkbox"> Запомнить меня</label>
+      <button class="button button_primary" type="submit">Войти</button>
+    </form>
+    <p class="account__switch">Нет аккаунта? <button type="button" class="button button_text" data-account-switch="register">Зарегистрироваться</button></p>
+  </div>
+  <div data-account-view="register" hidden>
+    <h2 id="account-register-title" tabindex="-1">Регистрация</h2>
+    <form class="form" action="#account" method="post" data-form="register">
+      <div class="form__field"><label for="register-username">Имя пользователя <span aria-hidden="true">*</span></label><input id="register-username" name="username" type="text" required minlength="3" maxlength="80" autocomplete="nickname"></div>
+      <div class="form__field"><label for="register-email">Электронная почта <span aria-hidden="true">*</span></label><input id="register-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="form__field"><label for="register-password">Пароль <span aria-hidden="true">*</span></label><input id="register-password" name="password" type="password" required minlength="8" autocomplete="new-password"></div>
+      <div class="form__field"><label for="register-password_confirm">Повторите пароль <span aria-hidden="true">*</span></label><input id="register-password_confirm" name="password_confirm" type="password" required autocomplete="new-password"></div>
+      <label class="form__check" for="register-terms"><input id="register-terms" name="terms" type="checkbox" required> Принимаю условия учебной формы <span aria-hidden="true">*</span></label>
+      <details class="form__terms"><summary>Условия учебной формы</summary><p>Для проверки используйте вымышленные данные. В этой версии данные не отправляются и аккаунт не создаётся.</p></details>
+      <button class="button button_primary" type="submit">Зарегистрироваться</button>
+    </form>
+    <p class="account__switch"><button type="button" class="button button_text" data-account-switch="login">Вернуться ко входу</button></p>
+  </div>
+  <p class="form__status" data-account-status role="status"></p>
+</dialog>
+</body>
+</html>

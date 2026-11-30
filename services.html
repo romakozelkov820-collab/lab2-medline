@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Медлиния — учебный сайт семейной медицинской клиники.">
+  <title>Услуги — Медлиния</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <noscript><style>
+    .header__inner { flex-wrap: wrap; padding-block: .6rem; }
+    .header .nav { position: static; display: block; box-shadow: none; }
+    .header .nav__list { flex-direction: row; padding: 0; }
+    .header .burger, .header .header__account { display: none; }
+  </style></noscript>
+</head>
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+<header class="header" data-header>
+  <div class="layout header__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Медлиния</a>
+    <button type="button" class="button button_icon burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav" data-menu>
+      <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Главное меню">
+      <ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="services.html" aria-current="page">Услуги</a></li>
+<li><a class="nav__link" href="doctors.html">Врачи</a></li>
+<li><a class="nav__link" href="contacts.html">Запись</a></li></ul>
+    </nav>
+    <button class="button button_outline header__account" type="button" data-account-open>
+      <span class="account-icon" aria-hidden="true"></span>Войти
+    </button>
+  </div>
+</header>
+<main id="main">
+  <section class="page-intro">
+      <div class="layout">
+        <p class="breadcrumb"><a href="index.html">Главная</a> <span aria-hidden="true">/</span> Услуги</p>
+        <h1>Услуги</h1><p>Выберите направление и посмотрите цены на консультации, исследования и анализы.</p>
+      </div>
+    </section>
+  <nav class="section-nav layout" aria-label="Разделы услуг"><ul class="section-nav__list"><li><a class="button button_outline" href="#consultations">Консультации</a></li><li><a class="button button_outline" href="#diagnostics">Диагностика</a></li><li><a class="button button_outline" href="#laboratory">Анализы</a></li><li><a class="button button_outline" href="#price">Прайс-лист</a></li></ul></nav>
+  <section class="section layout" id="consultations" aria-labelledby="consultations-title">
+      <div class="section__heading"><div><h2 id="consultations-title">Консультации</h2><p>Терапевт, кардиолог и невролог.</p></div></div>
+      <div class="card-grid"><article class="service-card" id="consult-therapist" data-service-id="consult-therapist">
+        <h3>Приём терапевта</h3><p class="service-card__price">2&nbsp;400&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Первичная консультация, обсуждение жалоб и результатов обследований.</p>
+          <p class="service-card__duration">30 мин</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=consult-therapist#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article>
+<article class="service-card" id="consult-cardiologist" data-service-id="consult-cardiologist">
+        <h3>Приём кардиолога</h3><p class="service-card__price">3&nbsp;200&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Консультация по вопросам здоровья сердца и сосудов.</p>
+          <p class="service-card__duration">40 мин</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=consult-cardiologist#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article>
+<article class="service-card" id="consult-neurologist" data-service-id="consult-neurologist">
+        <h3>Приём невролога</h3><p class="service-card__price">3&nbsp;000&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Консультация по вопросам здоровья нервной системы.</p>
+          <p class="service-card__duration">40 мин</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=consult-neurologist#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article></div>
+    </section><section class="section layout" id="diagnostics" aria-labelledby="diagnostics-title">
+      <div class="section__heading"><div><h2 id="diagnostics-title">Диагностика</h2><p>ЭКГ и ультразвуковые исследования.</p></div></div>
+      <div class="card-grid"><article class="service-card" id="ecg" data-service-id="ecg">
+        <h3>ЭКГ с расшифровкой</h3><p class="service-card__price">1&nbsp;400&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Регистрация электрокардиограммы и подготовка заключения.</p>
+          <p class="service-card__duration">20 мин</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=ecg#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article>
+<article class="service-card" id="us-abdomen" data-service-id="us-abdomen">
+        <h3>УЗИ брюшной полости</h3><p class="service-card__price">2&nbsp;900&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Ультразвуковое исследование органов брюшной полости.</p>
+          <p class="service-card__duration">30 мин</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=us-abdomen#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article>
+<article class="service-card" id="us-thyroid" data-service-id="us-thyroid">
+        <h3>УЗИ щитовидной железы</h3><p class="service-card__price">2&nbsp;100&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Ультразвуковое исследование щитовидной железы.</p>
+          <p class="service-card__duration">25 мин</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=us-thyroid#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article></div>
+    </section><section class="section layout" id="laboratory" aria-labelledby="laboratory-title">
+      <div class="section__heading"><div><h2 id="laboratory-title">Анализы</h2><p>Общий анализ крови, ферритин и глюкоза.</p></div></div>
+      <div class="card-grid"><article class="service-card" id="cbc" data-service-id="cbc">
+        <h3>Общий анализ крови</h3><p class="service-card__price">950&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Лабораторное исследование основных показателей крови.</p>
+          <p class="service-card__duration">1 рабочий день</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=cbc#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article>
+<article class="service-card" id="ferritin" data-service-id="ferritin">
+        <h3>Ферритин</h3><p class="service-card__price">1&nbsp;100&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Лабораторное определение уровня ферритина в крови.</p>
+          <p class="service-card__duration">1 рабочий день</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=ferritin#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article>
+<article class="service-card" id="glucose" data-service-id="glucose">
+        <h3>Глюкоза крови</h3><p class="service-card__price">450&nbsp;₽</p>
+        <details class="service-card__details">
+          <summary>Подробнее</summary>
+          <p>Лабораторное определение уровня глюкозы в крови.</p>
+          <p class="service-card__duration">1 рабочий день</p>
+        </details>
+        <a class="text-link service-card__link" href="contacts.html?service=glucose#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </article></div>
+    </section>
+  <section class="section layout" id="price" aria-labelledby="price-title">
+    <div class="section__heading"><h2 id="price-title">Прайс-лист</h2></div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Таблица цен на услуги">
+      <table class="price-table">
+        <caption>Цены учебной клиники и ориентировочные сроки</caption>
+        <thead><tr><th scope="col">Услуга</th><th scope="col">Приём или готовность</th><th scope="col">Стоимость</th></tr></thead>
+        <tbody><tr><th scope="row">Приём терапевта</th><td>30 мин</td><td>2&nbsp;400&nbsp;₽</td></tr>
+<tr><th scope="row">Приём кардиолога</th><td>40 мин</td><td>3&nbsp;200&nbsp;₽</td></tr>
+<tr><th scope="row">Приём невролога</th><td>40 мин</td><td>3&nbsp;000&nbsp;₽</td></tr>
+<tr><th scope="row">ЭКГ с расшифровкой</th><td>20 мин</td><td>1&nbsp;400&nbsp;₽</td></tr>
+<tr><th scope="row">УЗИ брюшной полости</th><td>30 мин</td><td>2&nbsp;900&nbsp;₽</td></tr>
+<tr><th scope="row">УЗИ щитовидной железы</th><td>25 мин</td><td>2&nbsp;100&nbsp;₽</td></tr>
+<tr><th scope="row">Общий анализ крови</th><td>1 рабочий день</td><td>950&nbsp;₽</td></tr>
+<tr><th scope="row">Ферритин</th><td>1 рабочий день</td><td>1&nbsp;100&nbsp;₽</td></tr>
+<tr><th scope="row">Глюкоза крови</th><td>1 рабочий день</td><td>450&nbsp;₽</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="layout">
+    <div class="footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Медлиния</a><p>Семейная клиника в Москве</p></div>
+      <nav aria-label="Меню в подвале"><ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="services.html" aria-current="page">Услуги</a></li>
+<li><a class="nav__link" href="doctors.html">Врачи</a></li>
+<li><a class="nav__link" href="contacts.html">Запись</a></li></ul></nav>
+      <div><a class="footer__link" href="contacts.html#feedback">Обратная связь <span class="arrow" aria-hidden="true"></span></a><p>Ежедневно, 09:00–20:00</p></div>
+    </div>
+    <p class="footer__note">Учебный проект. Контакты, специалисты и цены приведены для примера.</p>
+  </div>
+</footer>
+<dialog class="account" id="account" aria-labelledby="account-login-title">
+  <button type="button" class="button button_icon account__close" aria-label="Закрыть окно" data-account-close>×</button>
+  <div data-account-view="login">
+    <h2 id="account-login-title" tabindex="-1">Вход в аккаунт</h2>
+    <form class="form" action="#account" method="post" data-form="login">
+      <div class="form__field"><label for="login-email">Электронная почта <span aria-hidden="true">*</span></label><input id="login-email" name="email" type="email" required autocomplete="username"></div>
+      <div class="form__field"><label for="login-password">Пароль <span aria-hidden="true">*</span></label><input id="login-password" name="password" type="password" required autocomplete="current-password"></div>
+      <label class="form__check" for="login-remember"><input id="login-remember" name="remember" type="checkbox"> Запомнить меня</label>
+      <button class="button button_primary" type="submit">Войти</button>
+    </form>
+    <p class="account__switch">Нет аккаунта? <button type="button" class="button button_text" data-account-switch="register">Зарегистрироваться</button></p>
+  </div>
+  <div data-account-view="register" hidden>
+    <h2 id="account-register-title" tabindex="-1">Регистрация</h2>
+    <form class="form" action="#account" method="post" data-form="register">
+      <div class="form__field"><label for="register-username">Имя пользователя <span aria-hidden="true">*</span></label><input id="register-username" name="username" type="text" required minlength="3" maxlength="80" autocomplete="nickname"></div>
+      <div class="form__field"><label for="register-email">Электронная почта <span aria-hidden="true">*</span></label><input id="register-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="form__field"><label for="register-password">Пароль <span aria-hidden="true">*</span></label><input id="register-password" name="password" type="password" required minlength="8" autocomplete="new-password"></div>
+      <div class="form__field"><label for="register-password_confirm">Повторите пароль <span aria-hidden="true">*</span></label><input id="register-password_confirm" name="password_confirm" type="password" required autocomplete="new-password"></div>
+      <label class="form__check" for="register-terms"><input id="register-terms" name="terms" type="checkbox" required> Принимаю условия учебной формы <span aria-hidden="true">*</span></label>
+      <details class="form__terms"><summary>Условия учебной формы</summary><p>Для проверки используйте вымышленные данные. В этой версии данные не отправляются и аккаунт не создаётся.</p></details>
+      <button class="button button_primary" type="submit">Зарегистрироваться</button>
+    </form>
+    <p class="account__switch"><button type="button" class="button button_text" data-account-switch="login">Вернуться ко входу</button></p>
+  </div>
+  <p class="form__status" data-account-status role="status"></p>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Медлиния — учебный сайт семейной медицинской клиники.">
+  <title>Врачи — Медлиния</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <noscript><style>
+    .header__inner { flex-wrap: wrap; padding-block: .6rem; }
+    .header .nav { position: static; display: block; box-shadow: none; }
+    .header .nav__list { flex-direction: row; padding: 0; }
+    .header .burger, .header .header__account { display: none; }
+  </style></noscript>
+</head>
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+<header class="header" data-header>
+  <div class="layout header__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Медлиния</a>
+    <button type="button" class="button button_icon burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav" data-menu>
+      <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Главное меню">
+      <ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="services.html">Услуги</a></li>
+<li><a class="nav__link" href="doctors.html" aria-current="page">Врачи</a></li>
+<li><a class="nav__link" href="contacts.html">Запись</a></li></ul>
+    </nav>
+    <button class="button button_outline header__account" type="button" data-account-open>
+      <span class="account-icon" aria-hidden="true"></span>Войти
+    </button>
+  </div>
+</header>
+<main id="main">
+  <section class="page-intro">
+      <div class="layout">
+        <p class="breadcrumb"><a href="index.html">Главная</a> <span aria-hidden="true">/</span> Врачи</p>
+        <h1>Врачи</h1><p>Выберите специалиста по направлению приёма.</p>
+      </div>
+    </section>
+  <section class="section layout" aria-label="Специалисты клиники"><div class="card-grid"><article class="doctor-card">
+      <div class="doctor-card__portrait"><img src="assets/positivus-team-1.png" alt="" width="110" height="106" class="doctor-card__image"></div>
+      <div class="doctor-card__body">
+        <p class="doctor-card__role">Терапевт · Взрослый приём</p>
+        <h2>Елена Морозова</h2><p>Первичная консультация, разбор результатов исследований и план дальнейших обследований.</p>
+        <a class="text-link" href="contacts.html?service=consult-therapist#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+    </article><article class="doctor-card">
+      <div class="doctor-card__portrait"><img src="assets/positivus-team-3.png" alt="" width="103" height="103" class="doctor-card__image"></div>
+      <div class="doctor-card__body">
+        <p class="doctor-card__role">Кардиолог · Взрослый приём</p>
+        <h2>Алексей Волков</h2><p>Консультации по вопросам здоровья сердца и сосудов, оценка результатов ЭКГ.</p>
+        <a class="text-link" href="contacts.html?service=consult-cardiologist#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+    </article><article class="doctor-card">
+      <div class="doctor-card__portrait"><img src="assets/positivus-team-4.png" alt="" width="103" height="103" class="doctor-card__image"></div>
+      <div class="doctor-card__body">
+        <p class="doctor-card__role">Невролог · Взрослый приём</p>
+        <h2>Мария Лебедева</h2><p>Консультации по вопросам головной боли и других жалоб, связанных с нервной системой.</p>
+        <a class="text-link" href="contacts.html?service=consult-neurologist#feedback">Оставить заявку <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+    </article></div>
+    <p class="doctor-card-note">Портреты из макета Positivus иллюстрируют карточки вымышленных специалистов.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="layout">
+    <div class="footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Медлиния</a><p>Семейная клиника в Москве</p></div>
+      <nav aria-label="Меню в подвале"><ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="services.html">Услуги</a></li>
+<li><a class="nav__link" href="doctors.html" aria-current="page">Врачи</a></li>
+<li><a class="nav__link" href="contacts.html">Запись</a></li></ul></nav>
+      <div><a class="footer__link" href="contacts.html#feedback">Обратная связь <span class="arrow" aria-hidden="true"></span></a><p>Ежедневно, 09:00–20:00</p></div>
+    </div>
+    <p class="footer__note">Учебный проект. Контакты, специалисты и цены приведены для примера.</p>
+  </div>
+</footer>
+<dialog class="account" id="account" aria-labelledby="account-login-title">
+  <button type="button" class="button button_icon account__close" aria-label="Закрыть окно" data-account-close>×</button>
+  <div data-account-view="login">
+    <h2 id="account-login-title" tabindex="-1">Вход в аккаунт</h2>
+    <form class="form" action="#account" method="post" data-form="login">
+      <div class="form__field"><label for="login-email">Электронная почта <span aria-hidden="true">*</span></label><input id="login-email" name="email" type="email" required autocomplete="username"></div>
+      <div class="form__field"><label for="login-password">Пароль <span aria-hidden="true">*</span></label><input id="login-password" name="password" type="password" required autocomplete="current-password"></div>
+      <label class="form__check" for="login-remember"><input id="login-remember" name="remember" type="checkbox"> Запомнить меня</label>
+      <button class="button button_primary" type="submit">Войти</button>
+    </form>
+    <p class="account__switch">Нет аккаунта? <button type="button" class="button button_text" data-account-switch="register">Зарегистрироваться</button></p>
+  </div>
+  <div data-account-view="register" hidden>
+    <h2 id="account-register-title" tabindex="-1">Регистрация</h2>
+    <form class="form" action="#account" method="post" data-form="register">
+      <div class="form__field"><label for="register-username">Имя пользователя <span aria-hidden="true">*</span></label><input id="register-username" name="username" type="text" required minlength="3" maxlength="80" autocomplete="nickname"></div>
+      <div class="form__field"><label for="register-email">Электронная почта <span aria-hidden="true">*</span></label><input id="register-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="form__field"><label for="register-password">Пароль <span aria-hidden="true">*</span></label><input id="register-password" name="password" type="password" required minlength="8" autocomplete="new-password"></div>
+      <div class="form__field"><label for="register-password_confirm">Повторите пароль <span aria-hidden="true">*</span></label><input id="register-password_confirm" name="password_confirm" type="password" required autocomplete="new-password"></div>
+      <label class="form__check" for="register-terms"><input id="register-terms" name="terms" type="checkbox" required> Принимаю условия учебной формы <span aria-hidden="true">*</span></label>
+      <details class="form__terms"><summary>Условия учебной формы</summary><p>Для проверки используйте вымышленные данные. В этой версии данные не отправляются и аккаунт не создаётся.</p></details>
+      <button class="button button_primary" type="submit">Зарегистрироваться</button>
+    </form>
+    <p class="account__switch"><button type="button" class="button button_text" data-account-switch="login">Вернуться ко входу</button></p>
+  </div>
+  <p class="form__status" data-account-status role="status"></p>
+</dialog>
+</body>
+</html>
