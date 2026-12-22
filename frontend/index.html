@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="lab3.css">
   <link rel="stylesheet" href="home.css">
   <script src="app.js" defer></script>
   <noscript><style>
@@ -35,6 +36,7 @@
     <button class="button button_outline header__account" type="button" data-account-open>
       <span class="account-icon" aria-hidden="true"></span>Войти
     </button>
+    <a class="button button_outline" href="cart.html">Корзина (<span data-cart-count>0</span>)</a>
   </div>
 </header>
 <main id="main">
@@ -55,6 +57,12 @@
     <li><img src="assets/positivus-logo-zoom.svg" alt="Zoom" width="111" height="48"></li>
   </ul>
 
+  <section class="layout clinic-slider" id="clinic-slider" aria-label="Направления клиники">
+    <article data-slide><h2>Консультации специалистов</h2><p>Терапевт, кардиолог и невролог.</p><a href="services.html#consultations">Выбрать консультацию</a></article>
+    <article data-slide hidden><h2>Диагностика</h2><p>ЭКГ и ультразвуковые исследования.</p><a href="services.html#diagnostics">Выбрать обследование</a></article>
+    <article data-slide hidden><h2>Лабораторные анализы</h2><p>Анализ крови, ферритин и глюкоза.</p><a href="services.html#laboratory">Выбрать анализ</a></article>
+    <div><button id="slide-prev" class="button button_outline" type="button" aria-label="Назад">←</button> <span id="slide-number" aria-live="polite"></span> <button id="slide-next" class="button button_outline" type="button" aria-label="Вперёд">→</button></div>
+  </section>
   <section class="home-section layout" aria-labelledby="home-services">
     <header class="home-heading">
       <h2 id="home-services">Услуги</h2>
@@ -194,7 +202,7 @@
   <section class="home-section layout" id="feedback" aria-labelledby="home-contact">
     <header class="home-heading">
       <h2 id="home-contact">Обратная связь</h2>
-      <p>В учебной версии заявки не отправляются. Используйте вымышленные данные.</p>
+      <p>Для отправки обращения войдите в аккаунт. Используйте вымышленные данные.</p>
     </header>
     <div class="home-contact">
       <form class="form" action="contacts.html#feedback" method="post" data-form="feedback">
@@ -208,10 +216,10 @@
         </div>
         <div class="form__field">
           <label for="feedback-message">Сообщение <span aria-hidden="true">*</span></label>
-          <textarea id="feedback-message" name="message" required rows="5" maxlength="1000" placeholder="Например, укажите удобный день для визита"></textarea>
+          <textarea id="feedback-message" name="message" required minlength="10" rows="5" maxlength="1000" placeholder="Например, укажите удобный день для визита"></textarea>
         </div>
         <label class="form__check" for="feedback-privacy"><input id="feedback-privacy" name="privacy" type="checkbox" required> Даю согласие на обработку данных <span aria-hidden="true">*</span></label>
-        <details class="form__terms"><summary>Как используются данные</summary><p>В учебной версии поля используются для демонстрации проверки формы. Введённые данные не отправляются и не сохраняются.</p></details>
+        <label class="form__field">Оценка (для отзыва)<select name="rating"><option value="">Без оценки</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label><details class="form__terms"><summary>Как используются данные</summary><p>В учебной версии поля используются для демонстрации проверки формы. Обращение сохраняется в базе данных и доступно в личном кабинете.</p></details>
         <button class="button button_primary" type="submit">Отправить заявку <span class="arrow" aria-hidden="true"></span></button>
         <p class="form__status" role="status"></p>
       </form>
@@ -229,7 +237,7 @@
 <li><a class="nav__link" href="contacts.html">Запись</a></li></ul></nav>
       <div><a class="footer__link" href="contacts.html#feedback">Обратная связь <span class="arrow" aria-hidden="true"></span></a><p>Ежедневно, 09:00–20:00</p></div>
     </div>
-    <p class="footer__note">Учебный проект. Контакты, специалисты и цены приведены для примера.</p>
+    <p><a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a> · <a href="privacy.html" download="privacy.html">Скачать</a></p><p class="footer__note">Учебный проект. Контакты, специалисты и цены приведены для примера.</p>
   </div>
 </footer>
 <dialog class="account" id="account" aria-labelledby="account-login-title">
@@ -251,8 +259,8 @@
       <div class="form__field"><label for="register-email">Электронная почта <span aria-hidden="true">*</span></label><input id="register-email" name="email" type="email" required autocomplete="email"></div>
       <div class="form__field"><label for="register-password">Пароль <span aria-hidden="true">*</span></label><input id="register-password" name="password" type="password" required minlength="8" autocomplete="new-password"></div>
       <div class="form__field"><label for="register-password_confirm">Повторите пароль <span aria-hidden="true">*</span></label><input id="register-password_confirm" name="password_confirm" type="password" required autocomplete="new-password"></div>
-      <label class="form__check" for="register-terms"><input id="register-terms" name="terms" type="checkbox" required> Принимаю условия учебной формы <span aria-hidden="true">*</span></label>
-      <details class="form__terms"><summary>Условия учебной формы</summary><p>Для проверки используйте вымышленные данные. В этой версии данные не отправляются и аккаунт не создаётся.</p></details>
+      <label class="form__check" for="register-terms"><input id="register-terms" name="terms" type="checkbox" required> Принимаю <a href="privacy.html" target="_blank" rel="noopener">условия и политику</a> <span aria-hidden="true">*</span></label>
+      <details class="form__terms"><summary>Условия учебной формы</summary><p>Используйте вымышленные данные. Регистрация создаёт локальную учебную учётную запись.</p></details>
       <button class="button button_primary" type="submit">Зарегистрироваться</button>
     </form>
     <p class="account__switch"><button type="button" class="button button_text" data-account-switch="login">Вернуться ко входу</button></p>

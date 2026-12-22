@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Медлиния — учебный сайт семейной медицинской клиники.">
+  <title>Услуги — Медлиния</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="lab3.css">
+  <script src="app.js" defer></script>
+  <noscript><style>
+    .header__inner { flex-wrap: wrap; padding-block: .6rem; }
+    .header .nav { position: static; display: block; box-shadow: none; }
+    .header .nav__list { flex-direction: row; padding: 0; }
+    .header .burger, .header .header__account { display: none; }
+  </style></noscript>
+</head>
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+<header class="header" data-header>
+  <div class="layout header__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Медлиния</a>
+    <button type="button" class="button button_icon burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav" data-menu>
+      <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Главное меню">
+      <ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="services.html" aria-current="page">Услуги</a></li>
+<li><a class="nav__link" href="doctors.html">Врачи</a></li>
+<li><a class="nav__link" href="contacts.html">Запись</a></li></ul>
+    </nav>
+    <button class="button button_outline header__account" type="button" data-account-open>
+      <span class="account-icon" aria-hidden="true"></span>Войти
+    </button>
+    <a class="button button_outline" href="cart.html">Корзина (<span data-cart-count>0</span>)</a>
+  </div>
+</header>
+<main id="main">
+  <section class="page-intro">
+      <div class="layout">
+        <p class="breadcrumb"><a href="index.html">Главная</a> <span aria-hidden="true">/</span> Услуги</p>
+        <h1>Услуги</h1><p>Выберите направление и посмотрите цены на консультации, исследования и анализы.</p>
+      </div>
+    </section>
+  <nav class="section-nav layout" aria-label="Разделы услуг"><ul class="section-nav__list"><li><a class="button button_outline" href="#consultations">Консультации</a></li><li><a class="button button_outline" href="#diagnostics">Диагностика</a></li><li><a class="button button_outline" href="#laboratory">Анализы</a></li><li><a class="button button_outline" href="#price">Прайс-лист</a></li></ul></nav>
+  <section class="section layout">
+    <form id="search-form" class="search-bar"><label for="query">Поиск услуг</label><input id="query" name="query" type="search" maxlength="100" placeholder="Например, ЭКГ"><button class="button button_primary" type="submit">Найти</button></form>
+    <p id="catalog-status" role="status"></p><div id="dynamic-catalog"></div>
+  </section>
+  <section class="section layout" id="price"><h2>Прайс-лист</h2><table class="price-table"><thead><tr><th scope="col">Услуга</th><th scope="col">Цена</th></tr></thead><tbody id="dynamic-price"></tbody></table></section>
+</main>
+<footer class="footer">
+  <div class="layout">
+    <div class="footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Медлиния</a><p>Семейная клиника в Москве</p></div>
+      <nav aria-label="Меню в подвале"><ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="services.html" aria-current="page">Услуги</a></li>
+<li><a class="nav__link" href="doctors.html">Врачи</a></li>
+<li><a class="nav__link" href="contacts.html">Запись</a></li></ul></nav>
+      <div><a class="footer__link" href="contacts.html#feedback">Обратная связь <span class="arrow" aria-hidden="true"></span></a><p>Ежедневно, 09:00–20:00</p></div>
+    </div>
+    <p><a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a> · <a href="privacy.html" download="privacy.html">Скачать</a></p><p class="footer__note">Учебный проект. Контакты, специалисты и цены приведены для примера.</p>
+  </div>
+</footer>
+<dialog class="account" id="account" aria-labelledby="account-login-title">
+  <button type="button" class="button button_icon account__close" aria-label="Закрыть окно" data-account-close>×</button>
+  <div data-account-view="login">
+    <h2 id="account-login-title" tabindex="-1">Вход в аккаунт</h2>
+    <form class="form" action="#account" method="post" data-form="login">
+      <div class="form__field"><label for="login-email">Электронная почта <span aria-hidden="true">*</span></label><input id="login-email" name="email" type="email" required autocomplete="username"></div>
+      <div class="form__field"><label for="login-password">Пароль <span aria-hidden="true">*</span></label><input id="login-password" name="password" type="password" required autocomplete="current-password"></div>
+      <label class="form__check" for="login-remember"><input id="login-remember" name="remember" type="checkbox"> Запомнить меня</label>
+      <button class="button button_primary" type="submit">Войти</button>
+    </form>
+    <p class="account__switch">Нет аккаунта? <button type="button" class="button button_text" data-account-switch="register">Зарегистрироваться</button></p>
+  </div>
+  <div data-account-view="register" hidden>
+    <h2 id="account-register-title" tabindex="-1">Регистрация</h2>
+    <form class="form" action="#account" method="post" data-form="register">
+      <div class="form__field"><label for="register-username">Имя пользователя <span aria-hidden="true">*</span></label><input id="register-username" name="username" type="text" required minlength="3" maxlength="80" autocomplete="nickname"></div>
+      <div class="form__field"><label for="register-email">Электронная почта <span aria-hidden="true">*</span></label><input id="register-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="form__field"><label for="register-password">Пароль <span aria-hidden="true">*</span></label><input id="register-password" name="password" type="password" required minlength="8" autocomplete="new-password"></div>
+      <div class="form__field"><label for="register-password_confirm">Повторите пароль <span aria-hidden="true">*</span></label><input id="register-password_confirm" name="password_confirm" type="password" required autocomplete="new-password"></div>
+      <label class="form__check" for="register-terms"><input id="register-terms" name="terms" type="checkbox" required> Принимаю <a href="privacy.html" target="_blank" rel="noopener">условия и политику</a> <span aria-hidden="true">*</span></label>
+      <details class="form__terms"><summary>Условия учебной формы</summary><p>Используйте вымышленные данные. Регистрация создаёт локальную учебную учётную запись.</p></details>
+      <button class="button button_primary" type="submit">Зарегистрироваться</button>
+    </form>
+    <p class="account__switch"><button type="button" class="button button_text" data-account-switch="login">Вернуться ко входу</button></p>
+  </div>
+  <p class="form__status" data-account-status role="status"></p>
+</dialog>
+</body>
+</html>
