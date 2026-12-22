@@ -28,7 +28,9 @@
 .card__description { gap:10px; }
 .card__like-button { flex-shrink:0; }
 .card__image { cursor:pointer; }
-.toast { position:fixed; z-index:20; right:22px; bottom:22px; max-width:calc(100vw - 44px); padding:14px 20px; border-radius:12px; background:#e2f9e9; color:#183528; font-size:15px; font-weight:600; box-shadow:0 6px 26px #0006; opacity:0; transform:translateY(12px); pointer-events:none; transition:opacity .2s,transform .2s; }
+.toast { position:fixed; z-index:20; right:22px; bottom:22px; max-width:calc(100vw - 44px); padding:14px 20px; border-radius:12px; background:#e2f9e9; color:#183528; font:600 15px/1.35 'Inter',Arial,sans-serif; box-shadow:0 6px 26px #0006; opacity:0; transform:translateY(12px); pointer-events:none; transition:opacity .2s,transform .2s; }
 .toast_visible { opacity:1; transform:none; }
-.popup__content { max-height:calc(100vh - 60px); overflow-y:auto; }
+.popup { overflow-y:auto; padding-block:42px; box-sizing:border-box; }
+.popup__content { flex-shrink:0; }
+@media (max-height:620px) {.popup { align-items:flex-start; }}
 @media (prefers-reduced-motion:reduce) {.toast{transition:none;}}
