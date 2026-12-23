@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TECH / NEXT — учебный сайт технологической конференции.">
+  <title>Программа — TECH / NEXT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="conference.css"><script src="app.js" defer></script>
+  <noscript><style>
+    .header__inner { flex-wrap: wrap; padding-block: .6rem; }
+    .header .nav { position: static; display: block; box-shadow: none; }
+    .header .nav__list { flex-direction: row; padding: 0; }
+    .header .burger, .header .header__account { display: none; }
+  </style></noscript>
+</head>
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+<header class="header" data-header>
+  <div class="layout header__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>TECH / NEXT</a>
+    <button type="button" class="button button_icon burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav" data-menu>
+      <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Главное меню">
+      <ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="program.html" aria-current="page">Программа</a></li>
+<li><a class="nav__link" href="speakers.html">Спикеры</a></li>
+<li><a class="nav__link" href="registration.html">Регистрация</a></li></ul>
+    </nav>
+    <button class="button button_outline header__account" type="button" data-account-open>
+      <span class="account-icon" aria-hidden="true"></span>Войти
+    </button>
+  </div>
+</header>
+<main id="main"><section class="page-intro"><div class="layout"><p class="breadcrumb"><a href="index.html">Главная</a> / Программа</p><h1>Программа</h1><p>Выберите одну из девяти сессий по трём направлениям.</p></div></section><nav class="section-nav layout"><ul class="section-nav__list"><li><a class="button button_outline" href="#ai">Искусственный интеллект</a></li><li><a class="button button_outline" href="#web">Веб-разработка</a></li><li><a class="button button_outline" href="#security">Кибербезопасность</a></li></ul></nav><section class="section layout" id="ai"><h2>Искусственный интеллект</h2><div class="card-grid"><article class="service-card" id="ai-intro"><h3>Генеративный ИИ</h3><p>Практика LLM и промпт-инжиниринга · 45 мин</p><p class="service-card__price">1800 ₽</p><a class="button button_primary" href="registration.html?subject=ai-intro#feedback">Участвовать</a></article><article class="service-card" id="ml"><h3>Машинное обучение</h3><p>Модели, метрики и жизненный цикл · 60 мин</p><p class="service-card__price">2100 ₽</p><a class="button button_primary" href="registration.html?subject=ml#feedback">Участвовать</a></article><article class="service-card" id="agents"><h3>AI-агенты</h3><p>Инструменты и автономные рабочие процессы · 60 мин</p><p class="service-card__price">2400 ₽</p><a class="button button_primary" href="registration.html?subject=agents#feedback">Участвовать</a></article></div></section><section class="section layout" id="web"><h2>Веб-разработка</h2><div class="card-grid"><article class="service-card" id="frontend"><h3>Современный фронтенд</h3><p>Компоненты, доступность и производительность · 45 мин</p><p class="service-card__price">1500 ₽</p><a class="button button_primary" href="registration.html?subject=frontend#feedback">Участвовать</a></article><article class="service-card" id="backend"><h3>API и бэкенд</h3><p>Проектирование надёжных сервисов · 60 мин</p><p class="service-card__price">1900 ₽</p><a class="button button_primary" href="registration.html?subject=backend#feedback">Участвовать</a></article><article class="service-card" id="cloud"><h3>Облачная инфраструктура</h3><p>Контейнеры и непрерывная доставка · 60 мин</p><p class="service-card__price">2200 ₽</p><a class="button button_primary" href="registration.html?subject=cloud#feedback">Участвовать</a></article></div></section><section class="section layout" id="security"><h2>Кибербезопасность</h2><div class="card-grid"><article class="service-card" id="web-security"><h3>Безопасность веб-приложений</h3><p>OWASP и практические сценарии · 45 мин</p><p class="service-card__price">1700 ₽</p><a class="button button_primary" href="registration.html?subject=web-security#feedback">Участвовать</a></article><article class="service-card" id="privacy"><h3>Приватность данных</h3><p>Защита персональной информации · 45 мин</p><p class="service-card__price">1600 ₽</p><a class="button button_primary" href="registration.html?subject=privacy#feedback">Участвовать</a></article><article class="service-card" id="devsecops"><h3>DevSecOps</h3><p>Автоматизация проверки безопасности · 60 мин</p><p class="service-card__price">2300 ₽</p><a class="button button_primary" href="registration.html?subject=devsecops#feedback">Участвовать</a></article></div></section><section class="section layout"><h2>Расписание</h2><div class="table-wrap"><table class="price-table"><caption>15–16 мая</caption><thead><tr><th>Время</th><th>Сессия</th><th>Цена</th></tr></thead><tbody><tr><td>15 мая · 9:00</td><td>Генеративный ИИ</td><td>1800 ₽</td></tr><tr><td>15 мая · 11:00</td><td>Машинное обучение</td><td>2100 ₽</td></tr><tr><td>15 мая · 13:00</td><td>AI-агенты</td><td>2400 ₽</td></tr><tr><td>15 мая · 15:00</td><td>Современный фронтенд</td><td>1500 ₽</td></tr><tr><td>15 мая · 17:00</td><td>API и бэкенд</td><td>1900 ₽</td></tr><tr><td>16 мая · 9:00</td><td>Облачная инфраструктура</td><td>2200 ₽</td></tr><tr><td>16 мая · 11:00</td><td>Безопасность веб-приложений</td><td>1700 ₽</td></tr><tr><td>16 мая · 13:00</td><td>Приватность данных</td><td>1600 ₽</td></tr><tr><td>16 мая · 15:00</td><td>DevSecOps</td><td>2300 ₽</td></tr></tbody></table></div></section></main>
+<footer class="footer">
+  <div class="layout">
+    <div class="footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>TECH / NEXT</a><p>Технологическая конференция в Москве</p></div>
+      <nav aria-label="Меню в подвале"><ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="program.html" aria-current="page">Программа</a></li>
+<li><a class="nav__link" href="speakers.html">Спикеры</a></li>
+<li><a class="nav__link" href="registration.html">Регистрация</a></li></ul></nav>
+      <div><a class="footer__link" href="registration.html#feedback">Обратная связь <span class="arrow" aria-hidden="true"></span></a><p>15–16 мая · 09:00–19:00</p></div>
+    </div>
+    <p class="footer__note">Учебный проект. Контакты, спикеры и цены приведены для примера.</p>
+  </div>
+</footer>
+<dialog class="account" id="account" aria-labelledby="account-login-title">
+  <button type="button" class="button button_icon account__close" aria-label="Закрыть окно" data-account-close>×</button>
+  <div data-account-view="login">
+    <h2 id="account-login-title" tabindex="-1">Вход в аккаунт</h2>
+    <form class="form" action="#account" method="post" data-form="login">
+      <div class="form__field"><label for="login-email">Электронная почта <span aria-hidden="true">*</span></label><input id="login-email" name="email" type="email" required autocomplete="username"></div>
+      <div class="form__field"><label for="login-password">Пароль <span aria-hidden="true">*</span></label><input id="login-password" name="password" type="password" required autocomplete="current-password"></div>
+      <label class="form__check" for="login-remember"><input id="login-remember" name="remember" type="checkbox"> Запомнить меня</label>
+      <button class="button button_primary" type="submit">Войти</button>
+    </form>
+    <p class="account__switch">Нет аккаунта? <button type="button" class="button button_text" data-account-switch="register">Зарегистрироваться</button></p>
+  </div>
+  <div data-account-view="register" hidden>
+    <h2 id="account-register-title" tabindex="-1">Регистрация</h2>
+    <form class="form" action="#account" method="post" data-form="register">
+      <div class="form__field"><label for="register-username">Имя пользователя <span aria-hidden="true">*</span></label><input id="register-username" name="username" type="text" required minlength="3" maxlength="80" autocomplete="nickname"></div>
+      <div class="form__field"><label for="register-email">Электронная почта <span aria-hidden="true">*</span></label><input id="register-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="form__field"><label for="register-password">Пароль <span aria-hidden="true">*</span></label><input id="register-password" name="password" type="password" required minlength="8" autocomplete="new-password"></div>
+      <div class="form__field"><label for="register-password_confirm">Повторите пароль <span aria-hidden="true">*</span></label><input id="register-password_confirm" name="password_confirm" type="password" required autocomplete="new-password"></div>
+      <label class="form__check" for="register-terms"><input id="register-terms" name="terms" type="checkbox" required> Принимаю условия учебной формы <span aria-hidden="true">*</span></label>
+      <details class="form__terms"><summary>Условия учебной формы</summary><p>Для проверки используйте вымышленные данные. В этой версии данные не отправляются и аккаунт не создаётся.</p></details>
+      <button class="button button_primary" type="submit">Зарегистрироваться</button>
+    </form>
+    <p class="account__switch"><button type="button" class="button button_text" data-account-switch="login">Вернуться ко входу</button></p>
+  </div>
+  <p class="form__status" data-account-status role="status"></p>
+</dialog>
+</body>
+</html>

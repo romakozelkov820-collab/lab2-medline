@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TECH / NEXT — учебный сайт технологической конференции.">
+  <title>Спикеры — TECH / NEXT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="conference.css"><script src="app.js" defer></script>
+  <noscript><style>
+    .header__inner { flex-wrap: wrap; padding-block: .6rem; }
+    .header .nav { position: static; display: block; box-shadow: none; }
+    .header .nav__list { flex-direction: row; padding: 0; }
+    .header .burger, .header .header__account { display: none; }
+  </style></noscript>
+</head>
+<body>
+<a class="skip-link" href="#main">К основному содержанию</a>
+<header class="header" data-header>
+  <div class="layout header__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>TECH / NEXT</a>
+    <button type="button" class="button button_icon burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav" data-menu>
+      <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Главное меню">
+      <ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="program.html">Программа</a></li>
+<li><a class="nav__link" href="speakers.html" aria-current="page">Спикеры</a></li>
+<li><a class="nav__link" href="registration.html">Регистрация</a></li></ul>
+    </nav>
+    <button class="button button_outline header__account" type="button" data-account-open>
+      <span class="account-icon" aria-hidden="true"></span>Войти
+    </button>
+  </div>
+</header>
+<main id="main"><section class="page-intro"><div class="layout"><p class="breadcrumb"><a href="index.html">Главная</a> / Спикеры</p><h1>Спикеры</h1><p>Практики из технологической индустрии. Имена и биографии учебные.</p></div></section><section class="layout section"><div class="card-grid"><article class="doctor-card"><div class="next-avatar" aria-hidden="true">АС</div><div class="doctor-card__body"><p class="doctor-card__role">AI Engineer</p><h2>Анна Соколова</h2><p>Разработка генеративных моделей.</p><a href="program.html">Посмотреть доклад ↗</a></div></article><article class="doctor-card"><div class="next-avatar" aria-hidden="true">ИП</div><div class="doctor-card__body"><p class="doctor-card__role">ML Lead</p><h2>Илья Петров</h2><p>Машинное обучение в продукте.</p><a href="program.html">Посмотреть доклад ↗</a></div></article><article class="doctor-card"><div class="next-avatar" aria-hidden="true">МК</div><div class="doctor-card__body"><p class="doctor-card__role">Frontend Lead</p><h2>Мария Ким</h2><p>Доступные веб-интерфейсы.</p><a href="program.html">Посмотреть доклад ↗</a></div></article><article class="doctor-card"><div class="next-avatar" aria-hidden="true">ДС</div><div class="doctor-card__body"><p class="doctor-card__role">Backend Engineer</p><h2>Денис Смирнов</h2><p>Распределённые API и сервисы.</p><a href="program.html">Посмотреть доклад ↗</a></div></article><article class="doctor-card"><div class="next-avatar" aria-hidden="true">ЕК</div><div class="doctor-card__body"><p class="doctor-card__role">Security Engineer</p><h2>Елена Кузнецова</h2><p>Защита приложений и данных.</p><a href="program.html">Посмотреть доклад ↗</a></div></article><article class="doctor-card"><div class="next-avatar" aria-hidden="true">АВ</div><div class="doctor-card__body"><p class="doctor-card__role">Cloud Architect</p><h2>Артём Волков</h2><p>Инфраструктура и DevSecOps.</p><a href="program.html">Посмотреть доклад ↗</a></div></article></div></section></main>
+<footer class="footer">
+  <div class="layout">
+    <div class="footer__inner">
+      <div><a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>TECH / NEXT</a><p>Технологическая конференция в Москве</p></div>
+      <nav aria-label="Меню в подвале"><ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li>
+<li><a class="nav__link" href="program.html">Программа</a></li>
+<li><a class="nav__link" href="speakers.html" aria-current="page">Спикеры</a></li>
+<li><a class="nav__link" href="registration.html">Регистрация</a></li></ul></nav>
+      <div><a class="footer__link" href="registration.html#feedback">Обратная связь <span class="arrow" aria-hidden="true"></span></a><p>15–16 мая · 09:00–19:00</p></div>
+    </div>
+    <p class="footer__note">Учебный проект. Контакты, спикеры и цены приведены для примера.</p>
+  </div>
+</footer>
+<dialog class="account" id="account" aria-labelledby="account-login-title">
+  <button type="button" class="button button_icon account__close" aria-label="Закрыть окно" data-account-close>×</button>
+  <div data-account-view="login">
+    <h2 id="account-login-title" tabindex="-1">Вход в аккаунт</h2>
+    <form class="form" action="#account" method="post" data-form="login">
+      <div class="form__field"><label for="login-email">Электронная почта <span aria-hidden="true">*</span></label><input id="login-email" name="email" type="email" required autocomplete="username"></div>
+      <div class="form__field"><label for="login-password">Пароль <span aria-hidden="true">*</span></label><input id="login-password" name="password" type="password" required autocomplete="current-password"></div>
+      <label class="form__check" for="login-remember"><input id="login-remember" name="remember" type="checkbox"> Запомнить меня</label>
+      <button class="button button_primary" type="submit">Войти</button>
+    </form>
+    <p class="account__switch">Нет аккаунта? <button type="button" class="button button_text" data-account-switch="register">Зарегистрироваться</button></p>
+  </div>
+  <div data-account-view="register" hidden>
+    <h2 id="account-register-title" tabindex="-1">Регистрация</h2>
+    <form class="form" action="#account" method="post" data-form="register">
+      <div class="form__field"><label for="register-username">Имя пользователя <span aria-hidden="true">*</span></label><input id="register-username" name="username" type="text" required minlength="3" maxlength="80" autocomplete="nickname"></div>
+      <div class="form__field"><label for="register-email">Электронная почта <span aria-hidden="true">*</span></label><input id="register-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="form__field"><label for="register-password">Пароль <span aria-hidden="true">*</span></label><input id="register-password" name="password" type="password" required minlength="8" autocomplete="new-password"></div>
+      <div class="form__field"><label for="register-password_confirm">Повторите пароль <span aria-hidden="true">*</span></label><input id="register-password_confirm" name="password_confirm" type="password" required autocomplete="new-password"></div>
+      <label class="form__check" for="register-terms"><input id="register-terms" name="terms" type="checkbox" required> Принимаю условия учебной формы <span aria-hidden="true">*</span></label>
+      <details class="form__terms"><summary>Условия учебной формы</summary><p>Для проверки используйте вымышленные данные. В этой версии данные не отправляются и аккаунт не создаётся.</p></details>
+      <button class="button button_primary" type="submit">Зарегистрироваться</button>
+    </form>
+    <p class="account__switch"><button type="button" class="button button_text" data-account-switch="login">Вернуться ко входу</button></p>
+  </div>
+  <p class="form__status" data-account-status role="status"></p>
+</dialog>
+</body>
+</html>
