@@ -19,7 +19,7 @@ for name in ("index.html","program.html","speakers.html","registration.html","pr
     urlpatterns.append(path(name,page,{"name":name}))
 for asset in ("app.js","styles.css","home.css","lab3.css","conference.css"):
     urlpatterns.append(path(asset,serve,{"path":asset,"document_root":settings.BASE_DIR/"frontend"}))
-urlpatterns += [path("assets/<path:path>",serve,{"document_root":settings.BASE_DIR/"frontend"/"assets"})]
+urlpatterns += [path("favicon.ico",serve,{"path":"favicon.ico","document_root":settings.BASE_DIR/"frontend"/"assets"})]; urlpatterns += [path("assets/<path:path>",serve,{"document_root":settings.BASE_DIR/"frontend"/"assets"})]
 for name, view in {
     "register":views.register, "login":views.sign_in, "logout":views.sign_out, "profile":views.profile,
     "password":views.password_change, "feedback":views.feedback, "search":views.search, "viewed":views.viewed,
