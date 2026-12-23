@@ -1,0 +1,35 @@
+{
+  "pages": [
+    {
+      "name": "index",
+      "perf": {
+        "domContentLoaded": 3976,
+        "responseEnd": 2390
+      }
+    },
+    {
+      "name": "program",
+      "perf": {
+        "domContentLoaded": 729,
+        "responseEnd": 496
+      }
+    },
+    {
+      "name": "speakers",
+      "perf": {
+        "domContentLoaded": 467,
+        "responseEnd": 307
+      }
+    },
+    {
+      "name": "registration",
+      "perf": {
+        "domContentLoaded": 508,
+        "responseEnd": 325
+      }
+    }
+  ],
+  "keyboard": true,
+  "xss": true,
+  "sqlInput": true
+}
